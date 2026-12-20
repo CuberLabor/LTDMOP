@@ -1,0 +1,19 @@
+# PlatEMO output
+/Data/
+/results/
+
+# MATLAB editor, build and crash files
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.log
+matlab_crash_dump*
+*.fig
+slprj/
+codegen/
+
+# Local editor and OS metadata
+.vscode/
+.DS_Store
+Thumbs.db
