@@ -12,9 +12,15 @@
 >
 > — Liu Cixin, *The Three-Body Problem* (our translation)
 
-The core idea is simple. **Separate dynamic multi-objective optimization (DMOP) into spatial and temporal components, then extend the time horizon to study long-term dynamics.**
+The core idea is simple. **Separate dynamic multi-objective optimization (DMOP) into spatial and temporal dimensions, then extend the time horizon to study long-term dynamics.**
 
-🎬 [**Watch the English demo**](docs/LTDMOP.en.mp4)
+### 🎬 Video Demonstration
+
+
+https://github.com/user-attachments/assets/8d275e82-15b9-40a4-90e9-08c8a41b1e0e
+🎬 [**Video file location**](docs/LTDMOP.en.mp4)
+
+
 
 ## Repository Contents
 
@@ -56,7 +62,15 @@ See the [illustrated guide](docs/How-to-Run.md) for detailed instructions and th
 
 本文的核心思想很简单：**把动态多目标优化(DMOP)拆分为空间和时间，将时间尺度拓展至长期。**
 
-🎬 [**观看中文版演示**](docs/LTDMOP.zh.mp4)
+### 🎬 核心思想演示
+
+
+
+https://github.com/user-attachments/assets/77c6d8a7-6e30-42c7-b193-3a12622ab8e9
+
+
+
+🎬 [**视频文件位置**](docs/LTDMOP.zh.mp4)
 
 ## 仓库内容
 
