@@ -17,6 +17,6 @@ Download and extract the repository. In MATLAB, set the **Current Folder** to th
 
    ![PlatEMO with SF-LTDMOEA and LTD-SC0 selected, showing the parameter fields and the Start button](start-experiment.png)
 
-The plot updates during the run. When the progress bar reaches **100%**, the experiment is complete. With the default settings, the counter reads **100000 evaluations**.
+The plot updates during the run. When the progress bar reaches **100%**, the experiment is complete.
 
 [Requirements](../README.md#requirements) · [Parameter Guide](Parameter-Guide.md)
