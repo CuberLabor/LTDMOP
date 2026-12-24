@@ -18,6 +18,7 @@ The core idea is simple. **Separate dynamic multi-objective optimization (DMOP) 
 
 
 https://github.com/user-attachments/assets/8d275e82-15b9-40a4-90e9-08c8a41b1e0e
+
 🎬 [**Video file location**](docs/LTDMOP.en.mp4)
 
 
