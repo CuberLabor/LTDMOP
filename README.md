@@ -12,13 +12,9 @@
 >
 > — Liu Cixin, *The Three-Body Problem* (our translation)
 
-## What if we watch a little longer?
+The core idea is simple. **Separate dynamic multi-objective optimization (DMOP) into spatial and temporal components, then extend the time horizon to study long-term dynamics.**
 
-Watch the purple curve in D₄. At first, it just oscillates in a narrow band. Then it drops into a second band and keeps oscillating. Wait a little longer and it jumps back up.
-
-That’s the idea behind LTDMOP. **Separate the spatial and temporal dynamics, then extend the time horizon.** A longer view reveals patterns we might miss in a short experiment.
-
-🎬 [**Watch the English demo**](docs/LTDMOP.en.mp4) · 3:37 · The D₄ example starts at **2:23**.
+🎬 [**Watch the English demo**](docs/LTDMOP.en.mp4)
 
 ## Repository Contents
 
@@ -34,15 +30,13 @@ This repository includes [PlatEMO](https://github.com/BIMK/PlatEMO) v4.8 and the
 - Statistics and Machine Learning Toolbox
 - Deep Learning Toolbox
 
-You can run the algorithm on a CPU. Parallel Computing Toolbox is optional for parallel experiments or GPU acceleration with a compatible GPU.
-
 ## How to Run
 
 1. Download and extract the repository. In MATLAB, set **Current Folder** to the folder containing [`platemo.m`](platemo.m).
 2. Type `platemo` in the **Command Window** and press **Enter**.
 3. Select **SF-LTDMOEA** and **LTD-SC4**, then click **Start** to try the D₄ example from the video.
 
-See the [illustrated walkthrough](docs/How-to-Run.md) for screenshots or the [parameter guide](docs/Parameter-Guide.md) to adjust your experiment.
+See the [illustrated guide](docs/How-to-Run.md) for detailed instructions and the [parameter guide](docs/Parameter-Guide.md) for experiment settings.
 
 💬 Questions or ideas? Get in touch at [dj.@st.gxu.edu.cn](mailto:dj.@st.gxu.edu.cn).
 
@@ -60,13 +54,9 @@ See the [illustrated walkthrough](docs/How-to-Run.md) for screenshots or the [pa
 >
 > ——刘慈欣《三体》
 
-## 再多看一会儿，会发现什么？
+本文的核心思想很简单：**把动态多目标优化(DMOP)拆分为空间和时间，将时间尺度拓展至长期。**
 
-看看 D₄ 那条紫色曲线。起初，它只在一小段范围内上下振荡。再看一会儿，它突然跳到下方，在那里继续振荡。再等等，它又跳回来了！
-
-本文的核心思想其实很简单。**把空间和时间拆开来看，再把时间轴拉长。** 这样一来，短时间内看不出的变化规律就显现出来了。
-
-🎬 [**观看中文版演示**](docs/LTDMOP.zh.mp4) · 全长 3 分 37 秒 · D₄ 的例子从 **2 分 23 秒** 开始。
+🎬 [**观看中文版演示**](docs/LTDMOP.zh.mp4)
 
 ## 仓库内容
 
@@ -82,15 +72,13 @@ See the [illustrated walkthrough](docs/How-to-Run.md) for screenshots or the [pa
 - 统计与机器学习工具箱
 - 深度学习工具箱
 
-使用中央处理器即可运行算法。如需并行实验或使用兼容的显卡加速，可另行安装并行计算工具箱。
-
 ## 如何运行
 
 1. 下载并解压本仓库，在 MATLAB 中将“当前文件夹”切换到 [`platemo.m`](platemo.m) 所在的目录。
 2. 在“命令行窗口”输入 `platemo`，按回车键。
 3. 选择算法 **SF-LTDMOEA** 和测试问题 **LTD-SC4**，点击图下方的“开始”按钮，就能试一试视频里的 D₄ 示例。
 
-需要界面截图时，可以查看[图文运行指南](docs/How-to-Run.md)。想调整实验设置，可以查看[参数说明](docs/Parameter-Guide.md)。两份指南均为英文。
+运行步骤详见[图文运行指南](docs/How-to-Run.md)，实验参数详见[参数说明](docs/Parameter-Guide.md)。
 
 💬 如有问题，欢迎交流！[dj.@st.gxu.edu.cn](mailto:dj.@st.gxu.edu.cn)
 
