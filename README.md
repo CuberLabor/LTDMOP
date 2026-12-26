@@ -12,7 +12,7 @@
 >
 > — Cixin Liu, *The Dark Forest*, translated by Joel Martinsen
 
-The core idea is simple: existing research on dynamic multi-objective optimization (DMOP) typically considers relatively short time horizons. **This study extends the temporal dimension of DMOP to explore the characteristics of long-term environmental evolution and their impact on algorithm performance.**
+The core idea is simple: existing research on dynamic multi-objective optimization (DMOP) typically considers relatively short time horizons. This study extends the temporal dimension of DMOP to explore the characteristics of long-term environmental evolution and their impact on algorithm performance.
 
 ### 🎬 Illustration of the Core Idea
 
@@ -58,7 +58,7 @@ See the [illustrated guide](docs/How-to-Run.md) for detailed instructions and th
 >
 > ——刘慈欣《三体Ⅱ·黑暗森林》
 
-核心思想是简单的：现有动态多目标优化（DMOP）研究所考虑的时间范围相对有限。**本研究拓展 DMOP 的时间维度，探索长期环境演化特征及其对算法性能的影响。**
+核心思想是简单的：现有动态多目标优化（DMOP）研究所考虑的时间范围相对有限。本研究拓展 DMOP 的时间维度，探索长期环境演化特征及其对算法性能的影响。
 
 ### 🎬 核心思想演示
 
