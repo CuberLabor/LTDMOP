@@ -12,16 +12,13 @@
 >
 > — Liu Cixin, *The Three-Body Problem* (our translation)
 
-The core idea is simple. **Separate dynamic multi-objective optimization (DMOP) into spatial and temporal dimensions, then extend the time horizon to study long-term dynamics.**
+Existing research on dynamic multi-objective optimization (DMOP) typically considers relatively short time horizons. **This study extends the temporal dimension of DMOP to explore the characteristics of long-term environmental evolution and their impact on algorithm performance.**
 
-### 🎬 Video Demonstration
-
+### 🎬 Illustration of the Core Idea
 
 https://github.com/user-attachments/assets/8d275e82-15b9-40a4-90e9-08c8a41b1e0e
 
 🎬 [**Video file location**](docs/LTDMOP.en.mp4)
-
-
 
 ## Repository Contents
 
@@ -45,7 +42,7 @@ This repository includes [PlatEMO](https://github.com/BIMK/PlatEMO) v4.8 and the
 
 See the [illustrated guide](docs/How-to-Run.md) for detailed instructions and the [parameter guide](docs/Parameter-Guide.md) for experiment settings.
 
-💬 Questions or ideas? Get in touch at [dj.@st.gxu.edu.cn](mailto:dj.@st.gxu.edu.cn).
+💬 For any questions or further discussion, please feel free to contact us at [dj.@st.gxu.edu.cn](mailto:dj.@st.gxu.edu.cn).
 
 ---
 
@@ -61,15 +58,11 @@ See the [illustrated guide](docs/How-to-Run.md) for detailed instructions and th
 >
 > ——刘慈欣《三体》
 
-本文的核心思想很简单：**把动态多目标优化(DMOP)拆分为空间和时间，将时间尺度拓展至长期。**
+现有动态多目标优化（DMOP）研究所考虑的时间范围相对有限。**本研究拓展 DMOP 的时间维度，探索长期环境演化特征及其对算法性能的影响。**
 
 ### 🎬 核心思想演示
 
-
-
 https://github.com/user-attachments/assets/77c6d8a7-6e30-42c7-b193-3a12622ab8e9
-
-
 
 🎬 [**视频文件位置**](docs/LTDMOP.zh.mp4)
 
