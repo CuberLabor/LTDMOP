@@ -8,9 +8,9 @@
   <a href="#zh">Jump to the Chinese version ↓</a>
 </p>
 
-> “Truth is simple. Once you hear it, you wonder how you could have missed it all along.”
+> “The truth is simple. It’s the kind of thing that, once you hear it, you’ll wonder why you didn’t come up with it yourself.”
 >
-> — Liu Cixin, *The Three-Body Problem* (our translation)
+> — Cixin Liu, *The Dark Forest*, translated by Joel Martinsen
 
 Existing research on dynamic multi-objective optimization (DMOP) typically considers relatively short time horizons. **This study extends the temporal dimension of DMOP to explore the characteristics of long-term environmental evolution and their impact on algorithm performance.**
 
@@ -42,7 +42,7 @@ This repository includes [PlatEMO](https://github.com/BIMK/PlatEMO) v4.8 and the
 
 See the [illustrated guide](docs/How-to-Run.md) for detailed instructions and the [parameter guide](docs/Parameter-Guide.md) for experiment settings.
 
-💬 For any questions or further discussion, please feel free to contact us at [dj.@st.gxu.edu.cn](mailto:dj.@st.gxu.edu.cn).
+💬 For questions or further discussion, please contact [dj.@st.gxu.edu.cn](mailto:dj.@st.gxu.edu.cn).
 
 ---
 
@@ -56,7 +56,7 @@ See the [illustrated guide](docs/How-to-Run.md) for detailed instructions and th
 
 > “真理是简单的，它就是这种东西，让你听到后奇怪当初自己怎么就发现不了它。”
 >
-> ——刘慈欣《三体》
+> ——刘慈欣《三体Ⅱ·黑暗森林》
 
 现有动态多目标优化（DMOP）研究所考虑的时间范围相对有限。**本研究拓展 DMOP 的时间维度，探索长期环境演化特征及其对算法性能的影响。**
 
